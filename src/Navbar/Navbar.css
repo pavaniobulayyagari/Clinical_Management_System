@@ -1,0 +1,25 @@
+.nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #1e1e2f;
+  padding: 15px 30px;
+}
+
+.nav a {
+  text-decoration: none;
+}
+
+.nav p {
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav p:hover {
+  background-color: #4e73df;
+}
